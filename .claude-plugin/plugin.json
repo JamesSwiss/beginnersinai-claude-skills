@@ -1,0 +1,13 @@
+{
+  "name": "beginnersinai-starter-skills",
+  "description": "12 free AI skills for non-technical professionals. Built by Beginners in AI — the largest plain-English AI education library.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Beginners in AI",
+    "email": "j@beginnersinai.com"
+  },
+  "homepage": "https://beginnersinai.org/plugins",
+  "repository": "https://github.com/JamesSwiss/beginnersinai-claude-skills",
+  "license": "MIT",
+  "keywords": ["ai", "beginners", "prompts", "productivity", "non-technical", "frameworks"]
+}
